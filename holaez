@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allparin Linktree</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #121212;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .profile img {
+      width: 120px;
+      border-radius: 50%;
+    }
+    .links a {
+      display: block;
+      margin: 10px auto;
+      padding: 15px;
+      width: 80%;
+      border-radius: 10px;
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    .links a:hover {
+      opacity: 0.8;
+    }
+    .btn-purple { background: #6a1b9a; }
+    .btn-blue   { background: #1976d2; }
+    .btn-red    { background: #d32f2f; }
+    .btn-pink   { background: #e91e63; }
+    .btn-green  { background: #388e3c; }
+    .btn-black  { background: #000; }
+    .btn-yellow { background: #fbc02d; color: #000; }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <img src="your-profile.jpg" alt="profile">
+    <h1>AllParin</h1>
+    <p>เราคือร้านขายเกมแท้...</p>
+  </div>
+  <div class="links">
+    <a href="https://allparin.co.th" class="btn-purple">เลือกซื้อ https://holaeasy.rexzy.xyz/</a>
+    <a href="#" class="btn-blue">เพจติดต่อแอดมิน</a>
+    <a href="https://youtube.com" class="btn-red">ติดตาม YouTube</a>
+    <a href="https://instagram.com" class="btn-pink">ติดตาม Instagram</a>
+    <a href="https://tiktok.com" class="btn-black">ดูคลิป TikTok</a>
+    <a href="https://facebook.com" class="btn-green">กลุ่ม Facebook</a>
+    <a href="#" class="btn-yellow">ห้างหุ้นส่วนจำกัด</a>
+  </div>
+</body>
+</html>
